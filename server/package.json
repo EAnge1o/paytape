@@ -1,0 +1,18 @@
+{
+  "name": "paytape-server",
+  "version": "1.0.0",
+  "description": "paytape: x402 facilitator + MCP server + paid-API demo for the agent-payment settlement layer",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "facilitator": "node src/facilitator.js",
+    "paid-api": "node src/paid-api.js",
+    "mcp": "node src/mcp-server.js",
+    "demo": "node src/demo.js"
+  },
+  "dependencies": {
+    "viem": "^2.58.8"
+  }
+}
